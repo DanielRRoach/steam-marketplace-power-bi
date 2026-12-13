@@ -1,0 +1,11 @@
+Distinct app IDs: 27075
+Release dates: 1997-06-30 to 2019-05-01
+Most releases: [('2018', 8160), ('2017', 6357)]
+All: 27,075 titles, 27,090,122 positive / 32,803,682 ratings (82.58%)
+Indie: 2,623 titles, 1,911,051 positive / 2,142,037 ratings (89.22%)
+Adventure: 5,256 titles, 2,320,800 positive / 2,691,085 ratings (86.24%)
+RPG: 407 titles, 1,062,986 positive / 1,233,293 ratings (86.19%)
+Early Access: 9 titles, 391 positive / 742 ratings (52.70%)
+Free: 1 titles, 124 positive / 335 ratings (37.01%)
+Paid: 8 titles, 267 positive / 407 ratings (65.60%)
+Free titles: ['YouTube VR']
